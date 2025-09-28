@@ -1,0 +1,17 @@
+/* span{
+    color: blue;
+} */
+
+/* *{
+    margin: 0px;
+    padding: 0px;
+} */
+h1{
+    background-color: aqua;
+    /* padding: 20px; */
+    /* margin: 20px; */
+    /* width: 260px; */
+}
+span{
+    background-color: pink;
+}

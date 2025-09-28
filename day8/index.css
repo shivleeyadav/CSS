@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    gap: 10px;
+    perspective: 800px;
+}
+.box{
+    height: 150px;
+    width: 150px;
+    border-radius: 30%;
+    background-color: orange;
+    cursor: pointer;
+    transition-property: all;
+    transition-duration: 3s;
+    /* transition-timing-function: ease-out; */
+    animation-name: moving;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes moving {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+/* .box:hover{
+    background-color: plum;
+    /* width: 300px; */
+    /* height: 200px; */
+    /* transform: scaley(2); */
+    /* transform: translate(100px,200px); */
+    /* transform: rotate(30deg); */
+    /* transform: skewx(30deg); */
+    /* transform: translatez(200px); */
+    /* transform: rotate(90deg); */
+/* } */ 

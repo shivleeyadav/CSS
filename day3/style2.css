@@ -1,0 +1,34 @@
+#container{
+    background-color: yellow;
+    height: 250px;
+    width: 400px;
+    position: relative;
+}
+.box{
+    box-sizing: border-box;
+    background-color: rgba(0, 0, 255, 0.732);
+}
+.first{
+    height: 100px;
+    width: 100px;
+}
+.second{
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    bottom: 0px;
+}
+.third{
+    height: 100px;
+    width: 250px;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+}
+.fourth{
+    height: 100px;
+    width: 250px;
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+}

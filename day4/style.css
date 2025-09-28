@@ -1,0 +1,32 @@
+.container{
+    background-color: bisque;
+    display: flex;
+    height: 600px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    /* margin: 5px; */
+}
+.first{
+    background-color: green;
+    /* flex-basis: 200px; */
+    /* flex-grow: 1; */
+    /* flex-shrink: 2; */
+}
+.second{
+    background-color: orange;
+
+}
+.third{
+    background-color: aqua;
+    align-self: flex-start;
+
+}
+.fourth{
+    background-color: aquamarine;
+}

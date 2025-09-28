@@ -1,0 +1,44 @@
+/* tag based selection */
+
+/* h1{
+    background-color: aqua;
+}
+ul{
+    background-color: aquamarine;
+}
+h2{
+    background-color: beige;
+} */
+
+/* id based selection */
+ /* #first{
+    background-color: aqua;
+ }
+ #second{
+    background-color: pink;
+ } */
+
+ /* class based selection */
+
+ /* .third{
+    background-color: bisque;
+ } */
+
+ /* group based selection */
+/* 
+ h1,.third,#first{
+    background-color:rgba(234, 35, 21, 0.254);
+ } */
+  h1{
+     font-size: 50px;              /*px->picture element */
+  }
+  li{
+    font-size: 1em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 900;
+    font-style: italic;
+  }
+  h2{
+    font-size: 1rem;
+  }
+

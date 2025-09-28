@@ -1,0 +1,22 @@
+#container{
+    background-color: rgb(180, 30, 30);
+    height: 250px;
+    width: 400px;
+    position: relative;
+}
+#square{
+   background-color: blue;
+   height: 130px;
+   width: 400px;
+   position: absolute;
+   top: 60px;
+}
+#circle{
+    background-color: white;
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    border-radius: 50%;
+    top: 75px;
+    left: 150px;
+}
